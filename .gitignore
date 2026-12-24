@@ -1,0 +1,14 @@
+# The private story never goes in the repo: words, photos, the key, the QR card.
+private/
+*.key
+key.txt
+link.txt
+qr-card*.png
+memories.js
+*.jpg
+*.jpeg
+*.png
+*.zip
+*.m4a
+*.mp3
+*.opus
